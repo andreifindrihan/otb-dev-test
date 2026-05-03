@@ -20,7 +20,7 @@ Path aliases: `@/` and `~/` both resolve to `./src` (see [`vite.config.ts`](vite
 ## Getting started
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/andreifindrihan/otb-dev-test.git
 cd otb-dev-test
 npm install
 npm run dev
